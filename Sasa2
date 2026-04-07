@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prank Liability Waiver</title>
+    <style>
+        body { font-family: 'Courier New', Courier, monospace; background-color: #f4f4f4; display: flex; justify-content: center; padding: 50px; }
+        .contract-box { background: white; padding: 40px; border: 2px solid #333; box-shadow: 10px 10px 0px #000; max-width: 600px; width: 100%; }
+        h1 { text-align: center; text-transform: uppercase; border-bottom: 2px solid #000; padding-bottom: 10px; }
+        p { line-height: 1.6; font-size: 14px; }
+        .section { margin-top: 20px; font-weight: bold; }
+        .signature-space { margin-top: 40px; display: flex; justify-content: space-between; }
+        .sig-line { border-top: 1px solid #000; width: 200px; text-align: center; font-size: 12px; margin-top: 30px; }
+        .stamp { color: red; border: 3px solid red; display: inline-block; padding: 5px 10px; transform: rotate(-15deg); font-weight: bold; float: right; }
+    </style>
+</head>
+<body>
+
+<div class="contract-box">
+    <div class="stamp">OFFICIAL DOCUMENT</div>
+    <h1>Prank Liability Waiver</h1>
+    
+    <p>This document (the "Agreement") is entered into by the <strong>Prankee</strong> (the person about to get got) and the <strong>Prankster</strong> (the mastermind).</p>
+
+    <div class="section">1. ACKNOWLEDGMENT OF FOOLERY</div>
+    <p>The Prankee acknowledges that they may be subject to various forms of bamboozlement, shenanigans, or "trolling." The Prankee agrees to remain a "good sport" throughout the duration of the event.</p>
+
+    <div class="section">2. RELEASE OF LIABILITY</div>
+    <p>By signing below, the Prankee waives all rights to be "mad," "salty," or "pressed." The Prankster shall not be held at fault for any startled reactions, temporary confusion, or bruised egos resulting from the prank.</p>
+
+    <div class="section">3. NO SNITCHING CLAUSE</div>
+    <p>The Prankee agrees not to report said prank to any higher authorities, including but not limited to: parents, bosses, or the "group chat" in a way that makes the Prankster look like the bad guy.</p>
+
+    <div class="signature-space">
+        <div>
+            <div class="sig-line">Prankee Signature</div>
+        </div>
+        <div>
+            <div class="sig-line">Date</div>
+        </div>
+    </div>
+
+    <p style="text-align: center; margin-top: 40px; font-size: 10px; color: #666;">
+        *Non-binding. For entertainment purposes only. Stay safe out there.*
+    </p>
+</div>
+
+</body>
+</html>
